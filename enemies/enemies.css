@@ -1,0 +1,14 @@
+.page-wrap{width:min(1000px,calc(100% - 36px));margin:0 auto;padding:60px 0;text-align:center}
+.page-wrap h1{font-size:clamp(2rem,6vw,3rem);margin-bottom:12px}
+.page-wrap > p{color:var(--text-muted);max-width:620px;margin:0 auto 10px}
+.enemy-group{margin-top:50px}
+.enemy-group h2{font-size:1.4rem;margin-bottom:6px}
+.enemy-group .group-note{color:var(--text-muted);font-size:0.9rem;margin-bottom:22px}
+.enemy-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.enemy-card{display:block;padding:20px;background:var(--card-background);border:1px solid var(--card-border);border-top:2px solid var(--accent-crimson);border-radius:8px;text-decoration:none}
+.enemy-card:hover,.enemy-card:focus-visible{border-color:var(--accent-gold);transform:translateY(-4px)}
+.enemy-card.event{border-top-color:var(--accent-ice)}
+.enemy-card h3{font-size:1.05rem}
+.detail{display:block;text-align:left;margin-top:20px;padding:24px;background:var(--card-background);border:1px solid var(--card-border);border-radius:8px}
+.detail h2{font-size:1.3rem;margin-bottom:8px}
+.detail ul{padding-left:20px}
