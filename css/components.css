@@ -1,0 +1,772 @@
+
+/* ==========================================================
+   ARCANE LINEAGE — COMPONENTS
+   Reusable visual elements and decorative details.
+
+   Theme:
+   Enchanted Christmas / Medieval Winter Archive
+   Depends on colors.css
+   ========================================================== */
+
+
+/* ==========================================================
+   1. SHARED TRANSITIONS
+========================================================== */
+
+a,
+button,
+.guide-card,
+.knowledge-panel,
+.card-icon {
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* ==========================================================
+   2. SECTION EYEBROWS
+========================================================== */
+
+.eyebrow {
+    color: var(--text-highlight);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.hero-eyebrow {
+    color: var(--accent-ice);
+    text-shadow:
+        0 0 12px rgba(184, 221, 232, 0.25),
+        0 0 24px rgba(184, 221, 232, 0.10);
+}
+
+
+/* ==========================================================
+   3. DECORATIVE ORNAMENTS
+========================================================== */
+
+.ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin: 24px auto;
+    color: var(--accent-gold);
+}
+
+.ornament::before,
+.ornament::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--accent-gold),
+        transparent
+    );
+}
+
+.ornament::after {
+    transform: scaleX(-1);
+}
+
+.ornament span {
+    color: var(--accent-candlelight);
+    font-size: 1.15rem;
+    text-shadow: var(--glow-gold);
+}
+
+
+/* ==========================================================
+   4. BUTTONS
+========================================================== */
+
+/* Shared button foundation. */
+
+.btn,
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 27px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+/* Main welcome button. */
+
+.primary-button,
+.btn-primary {
+    color: var(--button-primary-text);
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.08),
+            transparent 65%
+        ),
+        var(--button-primary-background);
+
+    border-color: var(--accent-crimson-dark);
+
+    box-shadow:
+        0 4px 15px var(--shadow-dark),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.primary-button:hover,
+.btn-primary:hover {
+    color: var(--button-primary-text);
+    background: var(--button-primary-hover);
+    border-color: var(--accent-gold);
+
+    box-shadow:
+        0 5px 20px rgba(184, 74, 83, 0.25),
+        var(--glow-gold);
+
+    transform: translateY(-2px);
+}
+
+/* Secondary button. */
+
+.btn-secondary {
+    color: var(--button-secondary-text);
+    background: var(--button-secondary-background);
+    border-color: var(--accent-evergreen-dark);
+}
+
+.btn-secondary:hover {
+    background: var(--button-secondary-hover);
+    border-color: var(--accent-ice);
+    box-shadow: var(--glow-ice);
+    transform: translateY(-2px);
+}
+
+/* Outline button. */
+
+.btn-outline {
+    color: var(--accent-gold);
+    background: transparent;
+    border-color: var(--accent-gold);
+}
+
+.btn-outline:hover {
+    color: var(--color-dark);
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold);
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================================
+   5. ARCHIVE CARD GRID
+========================================================== */
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* ==========================================================
+   6. ARCHIVE CARDS
+========================================================== */
+
+.guide-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    padding: 32px 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(184, 221, 232, 0.035),
+            transparent 55%
+        ),
+        var(--card-background);
+
+    border: 1px solid var(--card-border);
+    border-top: 2px solid var(--accent-evergreen);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-card);
+
+    overflow: hidden;
+}
+
+/* Subtle magical light in the card background. */
+
+.guide-card::before {
+    content: "";
+    position: absolute;
+    top: -55px;
+    right: -55px;
+
+    width: 120px;
+    height: 120px;
+
+    background: radial-gradient(
+        circle,
+        rgba(232, 201, 130, 0.12),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+/* Decorative gold line. */
+
+.guide-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 28px;
+    right: 28px;
+
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--accent-gold),
+        transparent
+    );
+
+    opacity: 0.25;
+}
+
+/* Card hover effect. */
+
+.guide-card:hover {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(184, 221, 232, 0.06),
+            transparent 55%
+        ),
+        var(--card-background-hover);
+
+    border-color: var(--border-frost);
+    border-top-color: var(--accent-crimson-light);
+
+    box-shadow:
+        var(--shadow-card-hover),
+        var(--glow-ice);
+
+    transform: translateY(-5px);
+}
+
+/* Card headings. */
+
+.guide-card h3 {
+    position: relative;
+    margin: 0 0 12px;
+
+    color: var(--text-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Card descriptions. */
+
+.guide-card p {
+    position: relative;
+    color: var(--card-description);
+    font-size: 0.92rem;
+    line-height: 1.75;
+}
+
+/* Card category labels. */
+
+.guide-card .card-category {
+    margin-bottom: 10px;
+
+    color: var(--accent-ice);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+}
+
+/* Standard card links. */
+
+.guide-card .card-link {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+
+    margin-top: auto;
+    padding-top: 18px;
+
+    color: var(--accent-gold);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.guide-card .card-link:hover {
+    color: var(--accent-ice);
+    text-shadow: var(--glow-ice);
+}
+
+
+/* ==========================================================
+   7. ARCHIVE CARD ICONS
+========================================================== */
+
+.card-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 22px;
+
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+
+    font-size: 1.45rem;
+
+    background: rgba(255, 255, 255, 0.025);
+}
+
+/* Gold icon. */
+
+.card-icon.gold {
+    color: var(--accent-gold);
+    border-color: rgba(217, 193, 139, 0.35);
+    background: rgba(217, 193, 139, 0.08);
+}
+
+/* Orange / candlelight icon. */
+
+.card-icon.orange {
+    color: var(--accent-candlelight);
+    border-color: rgba(232, 201, 130, 0.35);
+    background: rgba(232, 201, 130, 0.08);
+}
+
+/* Red / crimson icon. */
+
+.card-icon.red {
+    color: var(--accent-crimson-light);
+    border-color: rgba(184, 74, 83, 0.35);
+    background: rgba(184, 74, 83, 0.08);
+}
+
+/* Blue / frost icon. */
+
+.card-icon.blue {
+    color: var(--accent-ice);
+    border-color: rgba(184, 221, 232, 0.35);
+    background: rgba(184, 221, 232, 0.08);
+}
+
+.guide-card:hover .card-icon {
+    box-shadow: var(--glow-gold);
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================================
+   8. ENEMIES — DUAL DESTINATION LINKS
+========================================================== */
+
+.enemy-destinations {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+
+    width: 100%;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+/* Separate links from ordinary card links. */
+
+.enemy-destinations .card-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 46px;
+
+    margin: 0;
+    padding: 10px 12px;
+
+    color: var(--accent-gold);
+    background: rgba(217, 193, 139, 0.055);
+
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.66rem;
+    letter-spacing: 0.07em;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.enemy-destinations .card-link:hover {
+    color: var(--accent-ice);
+    background: rgba(184, 221, 232, 0.08);
+
+    border-color: var(--accent-ice);
+
+    box-shadow: var(--glow-ice);
+    text-shadow: none;
+
+    transform: translateY(-2px);
+}
+
+/* Distinguish the boss destination slightly. */
+
+.enemy-destinations .card-link:last-child {
+    border-color: rgba(184, 74, 83, 0.35);
+}
+
+.enemy-destinations .card-link:last-child:hover {
+    color: var(--accent-crimson-light);
+    background: rgba(184, 74, 83, 0.09);
+    border-color: var(--accent-crimson);
+    box-shadow: 0 0 12px rgba(184, 74, 83, 0.12);
+}
+
+
+/* ==========================================================
+   9. PANELS AND ARCHIVE RECORDS
+========================================================== */
+
+.knowledge-panel {
+    position: relative;
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(184, 221, 232, 0.035),
+            transparent 60%
+        ),
+        var(--background-panel-dark);
+
+    border: 1px solid var(--border-default);
+    border-left: 3px solid var(--accent-gold);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-panel);
+}
+
+.knowledge-panel h3 {
+    margin-bottom: 20px;
+
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.archive-record {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid var(--border-default);
+}
+
+.archive-record:last-child {
+    border-bottom: none;
+}
+
+.archive-record span:first-child {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.archive-record span:last-child {
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+/* ==========================================================
+   10. QUOTE SECTION
+========================================================== */
+
+.quote-section {
+    position: relative;
+
+    padding: 65px 25px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(232, 201, 130, 0.07),
+            transparent 70%
+        ),
+        linear-gradient(
+            90deg,
+            rgba(49, 93, 70, 0.18),
+            rgba(184, 74, 83, 0.09),
+            rgba(49, 93, 70, 0.18)
+        ),
+        var(--background-section);
+
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+
+    text-align: center;
+}
+
+.quote-section blockquote {
+    max-width: 800px;
+    margin: 0 auto;
+
+    color: var(--text-heading);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.quote-section cite {
+    display: block;
+    margin-top: 20px;
+
+    color: var(--accent-gold);
+    font-size: 0.72rem;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+
+/* ==========================================================
+   11. SECTION DIVIDERS
+========================================================== */
+
+.section-divider {
+    width: min(100%, 500px);
+    height: 1px;
+    margin: 0 auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--accent-gold),
+        var(--accent-evergreen),
+        var(--accent-ice),
+        transparent
+    );
+
+    opacity: 0.5;
+}
+
+
+/* ==========================================================
+   12. CHRISTMAS / WINTER DECORATIVE DETAILS
+========================================================== */
+
+.frosted {
+    text-shadow:
+        0 0 8px rgba(184, 221, 232, 0.20),
+        0 0 18px rgba(184, 221, 232, 0.10);
+}
+
+.evergreen-accent {
+    border-left: 3px solid var(--accent-evergreen);
+}
+
+.crimson-accent {
+    border-left: 3px solid var(--accent-crimson);
+}
+
+.gold-accent {
+    border-left: 3px solid var(--accent-gold);
+}
+
+.snowflake {
+    color: var(--accent-ice);
+    opacity: 0.75;
+    text-shadow: var(--glow-ice);
+}
+
+.evergreen-text {
+    color: var(--accent-evergreen);
+}
+
+.crimson-text {
+    color: var(--accent-crimson);
+}
+
+.gold-text {
+    color: var(--accent-gold);
+}
+
+
+/* ==========================================================
+   13. LINKS
+========================================================== */
+
+.text-link {
+    color: var(--text-link);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+.text-link:hover {
+    color: var(--text-link-hover);
+    border-bottom-color: var(--text-link-hover);
+}
+
+
+/* ==========================================================
+   14. STATUS LABELS
+========================================================== */
+
+.status-label {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.status-orderly {
+    color: var(--alignment-orderly);
+    border-color: var(--alignment-orderly);
+    background: rgba(184, 221, 232, 0.08);
+}
+
+.status-neutral {
+    color: var(--alignment-neutral);
+    border-color: var(--alignment-neutral);
+    background: rgba(217, 193, 139, 0.08);
+}
+
+.status-chaotic {
+    color: var(--alignment-chaotic);
+    border-color: var(--alignment-chaotic);
+    background: rgba(212, 106, 114, 0.10);
+}
+
+
+/* ==========================================================
+   15. SELECTION AND ACCESSIBILITY
+========================================================== */
+
+::selection {
+    color: var(--selection-text);
+    background: var(--selection-background);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent-ice);
+    outline-offset: 4px;
+}
+
+
+/* ==========================================================
+   16. RESPONSIVE COMPONENTS
+========================================================== */
+
+@media (max-width: 768px) {
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .guide-card {
+        padding: 27px 23px;
+    }
+
+    .enemy-destinations {
+        gap: 8px;
+    }
+
+    .enemy-destinations .card-link {
+        padding: 10px 8px;
+        font-size: 0.63rem;
+    }
+
+    .knowledge-panel {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .enemy-destinations {
+        grid-template-columns: 1fr;
+    }
+
+    .enemy-destinations .card-link {
+        min-height: 42px;
+    }
+
+    .primary-button,
+    .btn {
+        max-width: 100%;
+        padding: 12px 20px;
+    }
+
+}
+
+
+/* ==========================================================
+   END OF COMPONENTS
+========================================================== */

@@ -1,0 +1,308 @@
+
+/* =========================================================
+   ARCANE LINEAGE COMPENDIUM
+   ENCHANTED CHRISTMAS / WINTER COLOR SYSTEM
+   ========================================================= */
+
+
+/* =========================
+   1. PRIMARY COLOR PALETTE
+========================= */
+
+:root {
+
+    /* Enchanted Winter Backgrounds */
+    --color-background: #101B19;
+    --color-background-secondary: #172329;
+    --color-background-tertiary: #202B30;
+
+    /* Panels and Surfaces */
+    --color-surface: #24252A;
+    --color-surface-light: #30343A;
+    --color-surface-dark: #191F22;
+
+    /* Christmas Colors */
+    --color-primary: #B84A53;
+    --color-secondary: #315D46;
+    --color-accent: #D9C18B;
+
+    /* Winter Colors */
+    --color-ice: #B8DDE8;
+    --color-snow: #F4F1E8;
+    --color-frost: #D4E8ED;
+
+    /* Decorative Colors */
+    --color-gold: #D9C18B;
+    --color-candlelight: #E8C982;
+    --color-evergreen: #315D46;
+    --color-crimson: #B84A53;
+    --color-silver: #B7C4CC;
+    --color-violet: #A493C7;
+
+    /* Text */
+    --color-text: #F4F1E8;
+    --color-text-secondary: #D5D7D2;
+    --color-text-muted: #A8B2B0;
+    --color-text-dark: #101B19;
+
+    /* Borders */
+    --color-border: #46534F;
+    --color-border-light: #75684E;
+    --color-border-dark: #293431;
+}
+
+
+/* =========================
+   2. BACKGROUND COLORS
+========================= */
+
+:root {
+
+    --background-main: var(--color-background);
+    --background-section: var(--color-background-secondary);
+
+    --background-panel: var(--color-surface);
+    --background-panel-light: var(--color-surface-light);
+    --background-panel-dark: var(--color-surface-dark);
+
+    --background-header: #0D1715;
+    --background-footer: #0B1413;
+
+    --background-overlay: rgba(8, 16, 15, 0.84);
+    --background-overlay-light: rgba(16, 27, 25, 0.65);
+
+    /* Christmas Atmosphere */
+    --background-christmas: rgba(49, 93, 70, 0.20);
+    --background-winter: rgba(184, 221, 232, 0.09);
+    --background-crimson: rgba(184, 74, 83, 0.10);
+    --background-candlelight: rgba(232, 201, 130, 0.08);
+
+    /* Magical Background Gradients */
+    --gradient-winter:
+        linear-gradient(135deg, #101B19 0%, #172329 55%, #101B19 100%);
+
+    --gradient-christmas:
+        linear-gradient(135deg, #101B19 0%, #1D3028 50%, #172329 100%);
+
+    --gradient-candlelight:
+        radial-gradient(ellipse at center, rgba(232, 201, 130, 0.12), transparent 70%);
+
+    --gradient-frost:
+        radial-gradient(ellipse at center, rgba(184, 221, 232, 0.10), transparent 70%);
+}
+
+
+/* =========================
+   3. TEXT COLORS
+========================= */
+
+:root {
+
+    --text-primary: var(--color-text);
+    --text-secondary: var(--color-text-secondary);
+    --text-muted: var(--color-text-muted);
+
+    /* Main Typography */
+    --text-heading: #D9C18B;
+    --text-body: #F4F1E8;
+    --text-subtle: #A8B2B0;
+
+    /* Holiday Typography */
+    --text-link: #B8DDE8;
+    --text-link-hover: #E8C982;
+
+    --text-highlight: #D9C18B;
+    --text-christmas: #D46A72;
+    --text-winter: #D4E8ED;
+
+    /* Additional Heading Accents */
+    --text-evergreen: #83A98B;
+    --text-candlelight: #E8C982;
+    --text-frost: #B8DDE8;
+}
+
+
+/* =========================
+   4. CHRISTMAS ACCENTS
+========================= */
+
+:root {
+
+    /* Crimson */
+    --accent-crimson: #B84A53;
+    --accent-crimson-light: #D46A72;
+    --accent-crimson-dark: #762D38;
+
+    /* Evergreen */
+    --accent-evergreen: #315D46;
+    --accent-evergreen-light: #83A98B;
+    --accent-evergreen-dark: #193528;
+
+    /* Antique Gold */
+    --accent-gold: #D9C18B;
+    --accent-gold-light: #F0DDAA;
+    --accent-gold-dark: #927747;
+
+    /* Candlelight */
+    --accent-candlelight: #E8C982;
+    --accent-candlelight-soft: #C8A96A;
+
+    /* Winter Ice */
+    --accent-ice: #B8DDE8;
+    --accent-ice-light: #E0F2F5;
+    --accent-ice-dark: #659CB5;
+
+    /* Snow */
+    --accent-snow: #F4F1E8;
+    --accent-frost: #D4E8ED;
+
+    /* Magical Violet */
+    --accent-violet: #A493C7;
+    --accent-violet-light: #C3B5DF;
+    --accent-violet-dark: #675780;
+}
+
+
+/* =========================
+   5. BORDERS
+========================= */
+
+:root {
+
+    --border-default: #46534F;
+    --border-light: #75684E;
+    --border-dark: #293431;
+
+    --border-accent: var(--color-gold);
+    --border-highlight: var(--color-ice);
+
+    --border-subtle: rgba(217, 193, 139, 0.20);
+    --border-strong: rgba(217, 193, 139, 0.55);
+
+    --border-christmas: rgba(184, 74, 83, 0.50);
+    --border-evergreen: rgba(49, 93, 70, 0.70);
+    --border-frost: rgba(184, 221, 232, 0.25);
+}
+
+
+/* =========================
+   6. BUTTON COLORS
+========================= */
+
+:root {
+
+    --button-primary-background: var(--color-crimson);
+    --button-primary-hover: #D46A72;
+    --button-primary-text: #FFFFFF;
+
+    --button-secondary-background: var(--color-evergreen);
+    --button-secondary-hover: #47785B;
+    --button-secondary-text: #F4F1E8;
+
+    --button-outline-border: var(--color-gold);
+    --button-outline-text: var(--color-gold);
+}
+
+
+/* =========================
+   7. CARD COLORS
+========================= */
+
+:root {
+
+    --card-background: var(--color-surface);
+    --card-background-hover: #30343A;
+
+    --card-border: var(--color-border);
+    --card-border-hover: var(--color-gold);
+
+    --card-heading: var(--color-text);
+    --card-description: var(--color-text-secondary);
+
+    --card-glow: rgba(232, 201, 130, 0.08);
+    --card-frost: rgba(184, 221, 232, 0.06);
+}
+
+
+/* =========================
+   8. STATUS COLORS
+========================= */
+
+:root {
+
+    --status-success: #83A98B;
+    --status-warning: #E8C982;
+    --status-danger: #D46A72;
+    --status-information: #B8DDE8;
+}
+
+
+/* =========================
+   9. DECORATIVE COLORS
+========================= */
+
+:root {
+
+    /* Holiday Decorations */
+    --decoration-gold: rgba(217, 193, 139, 0.70);
+    --decoration-crimson: rgba(184, 74, 83, 0.60);
+    --decoration-evergreen: rgba(49, 93, 70, 0.65);
+
+    /* Winter Decorations */
+    --decoration-ice: rgba(184, 221, 232, 0.50);
+    --decoration-snow: rgba(244, 241, 232, 0.30);
+
+    /* Magical Lighting */
+    --decoration-candlelight: rgba(232, 201, 130, 0.35);
+    --decoration-frostlight: rgba(184, 221, 232, 0.18);
+    --decoration-magic: rgba(164, 147, 199, 0.20);
+
+    /* Shadows */
+    --shadow-dark: rgba(0, 0, 0, 0.55);
+    --shadow-light: rgba(0, 0, 0, 0.25);
+
+    /* Atmospheric Glows */
+    --glow-gold: 0 0 18px rgba(232, 201, 130, 0.14);
+    --glow-ice: 0 0 18px rgba(184, 221, 232, 0.12);
+    --glow-crimson: 0 0 18px rgba(184, 74, 83, 0.12);
+}
+
+
+/* =========================
+   10. CLASS ALIGNMENT COLORS
+========================= */
+
+:root {
+
+    /* Orderly */
+    --alignment-orderly: #B8DDE8;
+    --alignment-orderly-dark: #659CB5;
+
+    /* Neutral */
+    --alignment-neutral: #D9C18B;
+    --alignment-neutral-dark: #927747;
+
+    /* Chaotic */
+    --alignment-chaotic: #D46A72;
+    --alignment-chaotic-dark: #762D38;
+}
+
+
+/* =========================
+   11. SELECTION & SCROLLBAR
+========================= */
+
+:root {
+
+    --selection-background: var(--color-crimson);
+    --selection-text: #FFFFFF;
+
+    --scrollbar-track: #101B19;
+    --scrollbar-thumb: #46534F;
+    --scrollbar-thumb-hover: #D9C18B;
+}
+
+
+/* =========================
+   END OF COLOR SYSTEM
+========================= */
